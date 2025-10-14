@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 32px 24px;
+}
+
+.survey h1 {
+    color: #008080;
+    margin-bottom: 8px;
+}
+
+.survey p {
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.information h2,
+.heard h2,
+.announcement h2 {
+    color: #008080;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-size: 1.2em;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 16px;
+    padding: 0;
+}
+
+legend {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+label {
+    margin-right: 16px;
+}
+
+select {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.submit {
+    text-align: right;
+}
+
+button[type="submit"] {
+    background: #008080;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #005f5f;
+}
+
+/* Logo styling */
+.logo {
+    display: block;
+    margin: 0 auto 24px auto;
+    max-width: 120px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}

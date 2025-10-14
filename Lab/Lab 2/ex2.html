@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox 3-Column Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: bisque;
+        }
+        
+        .container {
+            width: 900px; /* Fixed width */
+            margin: 0 auto;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid;
+        }
+        
+        .header {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid #ff8c00;
+            flex-shrink: 0;
+        }
+        
+        .main-row {
+            display: flex;
+            flex: 1;
+        }
+        
+        .sidebar-a {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            border-right: 3px solid #ff8c00;
+            width: 200px; /* Fixed width */
+            flex-shrink: 0;
+        }
+        
+        .main-content {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            flex: 1; /* Takes remaining space */
+            border-right: 3px solid #ff8c00;
+        }
+        
+        .sidebar-b {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            width: 200px; /* Fixed width */
+            flex-shrink: 0;
+        }
+        
+        .footer {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #ff8c00;
+            flex-shrink: 0;
+        }
+        
+        h2, h3 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h2>Header</h2>
+        </header>
+        
+        <div class="main-row">
+            <aside class="sidebar-a">
+                <h3>Sidebar A</h3>
+            </aside>
+            
+            <main class="main-content">
+                <h2>Main content</h2>
+            </main>
+            
+            <aside class="sidebar-b">
+                <h3>Sidebar B</h3>
+            </aside>
+        </div>
+        
+        <footer class="footer">
+            <h3>Footer</h3>
+        </footer>
+    </div>
+</body>
+</html>
